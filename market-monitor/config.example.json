@@ -1,0 +1,68 @@
+{
+  "watchlist": {
+    "stocks": ["AAPL", "TSLA", "NVDA", "SPY", "QQQ"],
+    "crypto": ["BTC/USDT", "ETH/USDT", "SOL/USDT"],
+    "forex": ["EURUSD=X", "GBPUSD=X"]
+  },
+  "intervals": {
+    "check_every_seconds": 60,
+    "candle_timeframe": "5m",
+    "history_periods": 100
+  },
+  "strategies": {
+    "rsi": {
+      "enabled": true,
+      "period": 14,
+      "oversold": 30,
+      "overbought": 70
+    },
+    "macd": {
+      "enabled": true,
+      "fast": 12,
+      "slow": 26,
+      "signal": 9
+    },
+    "bollinger_bands": {
+      "enabled": true,
+      "period": 20,
+      "std_dev": 2.0
+    },
+    "ema_cross": {
+      "enabled": true,
+      "fast_ema": 9,
+      "slow_ema": 21
+    },
+    "volume_spike": {
+      "enabled": true,
+      "multiplier": 2.0
+    }
+  },
+  "notifications": {
+    "telegram": {
+      "enabled": true,
+      "bot_token": "YOUR_BOT_TOKEN_HERE",
+      "chat_id": "YOUR_CHAT_ID_HERE"
+    },
+    "discord": {
+      "enabled": false,
+      "webhook_url": "YOUR_DISCORD_WEBHOOK_URL"
+    },
+    "email": {
+      "enabled": false,
+      "smtp_host": "smtp.gmail.com",
+      "smtp_port": 587,
+      "sender": "your@gmail.com",
+      "password": "YOUR_APP_PASSWORD",
+      "recipients": ["your@gmail.com"]
+    }
+  },
+  "tradingview_webhook": {
+    "enabled": true,
+    "port": 5000,
+    "secret_token": "YOUR_SECRET_TOKEN"
+  },
+  "alerts": {
+    "min_signal_strength": 2,
+    "cooldown_minutes": 30
+  }
+}
